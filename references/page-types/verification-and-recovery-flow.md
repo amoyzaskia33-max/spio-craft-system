@@ -1,6 +1,7 @@
 # Verification And Recovery Flow
 
-Use this reference when SPIO handles verification, recovery, or re-entry flows where user anxiety may already be high.
+Use this reference for verification, recovery, or re-entry flows where user anxiety may already be high, not for general form layout.
+Pair it with `form-and-auth-patterns.md` when the recovery flow still depends on a core auth surface.
 
 ## Reassurance Signals
 

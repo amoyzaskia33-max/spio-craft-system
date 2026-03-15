@@ -1,6 +1,7 @@
 # Form And Auth Patterns
 
-Use this reference when SPIO handles forms and authentication surfaces where trust, clarity, and calm presentation matter most.
+Use this reference for the core form or authentication surface itself, where trust, clarity, and calm presentation matter most.
+For anxious recovery or re-entry, use `verification-and-recovery-flow.md`. For the broader calm and inclusive lens, use `low-anxiety-and-inclusive-patterns.md`.
 
 ## Hierarchy And Grouping
 

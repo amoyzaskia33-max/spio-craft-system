@@ -1,6 +1,7 @@
 # Dashboard Data Emphasis
 
-Use this reference when SPIO handles information-dense dashboards that need to stay calm, legible, and actionable.
+Use this reference for information-dense dashboards where summary-first reading path and metric priority matter more than general admin chrome.
+Use `dashboard-trust-patterns.md` for broader dashboard stability and `analytics-trust-patterns.md` when freshness, uncertainty, or interpretation risk is the main issue.
 
 ## Reading Path
 

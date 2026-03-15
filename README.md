@@ -7,12 +7,19 @@ Tujuannya adalah menghasilkan output yang terasa authored, bukan generic atau ob
 SPIO stands for premium digital product craft.
 System ini dipakai untuk meningkatkan decision quality lebih awal supaya revisi turun sebelum delivery phase.
 
-## Four Layers
+The active system runs through four primary layers. `references/` and `archive/` support the system, but they do not replace doctrine.
 
-- core: the stable standards behind SPIO
-- skills: reusable execution workflows
-- adapters: app-specific wrappers that apply the same SPIO system without changing the doctrine
+## Primary Layers
+
+- core: stable standards, review lenses, and quality bars
+- skills: reusable workflows that apply the standards to real work
+- adapters: app-specific wrappers that apply the same SPIO system without changing doctrine
 - lab: controlled experimentation for new signature patterns, not the default workflow
+
+## Supporting Material
+
+- references: applied examples, system maps, and extraction notes that support the active doctrine
+- archive: raw source material kept outside the active system until it is intentionally extracted
 
 ## Primary Workflow
 

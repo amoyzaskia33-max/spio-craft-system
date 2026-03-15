@@ -1,7 +1,7 @@
 # Qwen Adapter
 
-Use this adapter to apply the same SPIO system inside Qwen without changing the core logic.
-Adapter ini menyesuaikan workflow di Qwen, bukan mengubah doctrine SPIO.
+Use this adapter as a workflow wrapper for applying the same SPIO system inside Qwen.
+Adapter ini menerjemahkan cara kerja SPIO ke Qwen, bukan mengubah doctrine di `core/` atau workflow di `skills/`.
 
 ## What Stays Constant
 

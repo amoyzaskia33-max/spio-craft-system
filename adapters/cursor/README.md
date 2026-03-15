@@ -1,7 +1,7 @@
 # Cursor Adapter
 
-Use this adapter to apply the same SPIO system inside Cursor without changing the core logic.
-Adapter ini menyesuaikan workflow di Cursor, bukan mengubah doctrine SPIO.
+Use this adapter as a workflow wrapper for applying the same SPIO system inside Cursor.
+Adapter ini menerjemahkan cara kerja SPIO ke Cursor, bukan mengubah doctrine di `core/` atau workflow di `skills/`.
 
 ## What Stays Constant
 

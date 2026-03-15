@@ -1,6 +1,7 @@
 # Guided Continuity And Onboarding
 
-Use this reference when SPIO handles onboarding, setup, or any guided multi-step flow where orientation must stay intact from one step to the next.
+Use this reference for any guided multi-step flow where orientation must stay intact from one step to the next.
+When the surface is specifically product setup or activation, use `onboarding-sequence.md` as the primary page reference.
 
 ## Step Structure
 

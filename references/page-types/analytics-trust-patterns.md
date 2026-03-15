@@ -1,6 +1,7 @@
 # Analytics Trust Patterns
 
-Use this reference when SPIO handles analytics surfaces where people need confidence in the data, the timeframe, and the meaning of change.
+Use this reference when people need confidence in the data, the timeframe, and the meaning of change.
+This is the analytics interpretation lens; pair it with `dashboard-data-emphasis.md` for layout composition and `dashboard-trust-patterns.md` for broader dashboard stability.
 
 ## Status Communication
 

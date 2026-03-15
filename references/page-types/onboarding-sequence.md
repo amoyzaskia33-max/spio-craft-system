@@ -1,6 +1,7 @@
 # Onboarding Sequence
 
-Use this reference when SPIO onboarding must feel clear, guided, and calm without becoming over-designed friction.
+Use this reference for product onboarding and setup sequences where completion speed and confidence matter.
+For broader multi-step continuity patterns beyond onboarding, use `guided-continuity-and-onboarding.md`.
 
 ## Step Logic
 

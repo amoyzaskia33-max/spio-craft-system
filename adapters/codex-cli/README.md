@@ -1,7 +1,7 @@
 # Codex CLI Adapter
 
-Use this adapter to apply the same SPIO system inside Codex CLI without changing the core logic.
-Adapter ini mengubah cara menjalankan workflow di Codex, bukan isi doctrine SPIO.
+Use this adapter as a workflow wrapper for applying the same SPIO system inside Codex CLI.
+Adapter ini menerjemahkan cara kerja SPIO ke Codex, bukan mengubah doctrine di `core/` atau workflow di `skills/`.
 
 ## What Stays Constant
 

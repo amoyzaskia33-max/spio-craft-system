@@ -1,6 +1,7 @@
 # Low-Anxiety And Inclusive Patterns
 
-Use this reference when SPIO handles surfaces where clarity, accessibility, and calm trust matter more than expressive styling.
+Use this as a cross-surface calmness and accessibility lens when a surface is serious, high-friction, or easy to overwhelm.
+Pair it with a more specific page reference instead of treating it as a standalone page recipe.
 
 ## Entry Clarity
 

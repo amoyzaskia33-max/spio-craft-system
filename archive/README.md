@@ -2,6 +2,12 @@
 
 This folder stores source material that may inform SPIO later, without becoming part of the active system by default.
 
+## Position In The Repo
+
+- `archive/` stores raw source material that is not yet part of SPIO
+- `references/` stores active applied examples and extraction support docs already written into SPIO form
+- `lab/` stores controlled experiments that may become part of SPIO later
+
 ## Current Use
 
 - `legacy-source/skill-old`: cloned legacy repository kept as raw input for review and extraction

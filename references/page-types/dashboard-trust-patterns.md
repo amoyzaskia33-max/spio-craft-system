@@ -1,6 +1,7 @@
 # Dashboard Trust Patterns
 
-Use this reference when a dashboard must feel calm, legible, and trustworthy under real use.
+Use this reference for broad dashboards and admin surfaces where calm hierarchy, scanability, and trust matter most under real use.
+For denser metric composition, use `dashboard-data-emphasis.md`. For interpretation-heavy analytics, use `analytics-trust-patterns.md`.
 
 ## Hierarchy Pattern
 

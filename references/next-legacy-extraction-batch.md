@@ -1,6 +1,7 @@
 # Next Legacy Extraction Batch
 
 Use this file to decide the next SPIO files to create from legacy source material.
+This is an extraction support doc, not part of the default SPIO reading path.
 Do not migrate folders directly. Rewrite only the strongest ideas into SPIO language and structure.
 
 ## 1. Agent Workflow Operating System

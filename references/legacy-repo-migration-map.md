@@ -1,6 +1,7 @@
 # Legacy Repo Migration Map
 
 Use this map when extracting value from `archive/legacy-source/skill-old`.
+This is an extraction support doc, not part of the default SPIO reading path.
 Migrate ideas, not folders. Rewrite the useful parts into SPIO language instead of importing the legacy structure.
 
 ## Migration Rule

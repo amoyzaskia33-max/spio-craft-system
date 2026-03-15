@@ -2,6 +2,7 @@
 
 SPIO visual language harus terasa sharp, calm, dan convincing.
 Visual decisions dipakai untuk membangun focus, authority, usability, dan trust, bukan untuk membuat interface terlihat sibuk atau "lebih modern".
+Arahnya adalah soft pastel neo-naive editorial: premium in structure, distinctive in selection, and restrained in execution.
 
 ## Core Character
 
@@ -20,6 +21,7 @@ Visual decisions dipakai untuk membangun focus, authority, usability, dan trust,
 - motion should stay functional and clarify transitions, state, or emphasis
 - signature elements should be modular enough to repeat without becoming repetitive
 - interfaces must feel authored, not assembled from defaults
+- selective hand-drawn, childlike, or surreal accents may add identity only when structure stays in control
 
 ## Avoid
 
@@ -30,6 +32,7 @@ Visual decisions dipakai untuk membangun focus, authority, usability, dan trust,
 - perfect symmetry without a reason
 - decorative motion without an informational role
 - pastel palettes that reduce legibility or trust
+- playful accents that make the product feel less credible
 
 ## Typography Direction
 
@@ -52,3 +55,10 @@ Visual decisions dipakai untuk membangun focus, authority, usability, dan trust,
 - accents should feel selective, not sprayed across the interface
 - signature logic should make the product easier to recognize without making the system harder to use
 - signature elements must never reduce clarity, trust, or implementation quality
+
+## Restraint Rules
+
+- premium structure should carry the system before accents do
+- choose one dominant signature family before adding a second
+- keep surreal or childlike notes as tension, not as the whole interface language
+- if the result becomes noisy, cute, or unstable, the system is over-styled
